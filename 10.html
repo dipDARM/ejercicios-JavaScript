@@ -1,0 +1,17 @@
+<h1>Revisa la consola del navegador</h1>
+<script>
+let numero = 1;
+while (numero <= 50) {
+if (numero % 2 === 0) {
+console.log(`${numero} es par`);
+
+}
+numero++; // ¡Importante! Sin esto, bucle infinito
+}
+// do...while: ejecuta al menos UNA vez
+let intentos = 0;
+do {
+console.log(`Intento ${intentos + 1}`);
+intentos++;
+} while (intentos < 5);
+</script>
